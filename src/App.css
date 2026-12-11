@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Main Container */
+.goal-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 32px;
+  background-color: #ffffff;
+  min-height: 100vh;
+  border-left: 2px solid #e5e7eb;
+}
+
+/* Heading */
+.goal-container h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 38px;
+}
+
+/* Paragraph */
+.goal-container p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  color: #334155;
+}
+
+/* List */
+.goal-container ul {
+  padding-left: 28px;
+}
+
+/* List Items */
+.goal-container ul li {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  padding-left: 8px;
+  color: #334155;
+}
+
+/* Bullet Color */
+.goal-container ul li::marker {
+  color: #cbd5e1;
+  font-size: 18px;
+}
